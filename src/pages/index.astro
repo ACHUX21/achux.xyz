@@ -1,58 +1,1216 @@
 ---
 import Base from '../layouts/Base.astro';
-import Nav from '../components/Nav.astro';
-import Rail from '../components/Rail.astro';
-import Hero from '../components/Hero.astro';
-import About from '../components/About.astro';
-import Record from '../components/Record.astro';
-import Projects from '../components/Projects.astro';
-import Contact from '../components/Contact.astro';
-import Command from '../components/Command.astro';
 ---
 <Base>
-  <Nav />
-  <Rail />
-  <main id="main">
-    <Hero />
-    <About />
-    <Record />
-    <Projects />
-    <Contact />
+<!-- ======================================================================
+       FIXED DESKTOP LEFT INDEX RAIL
+       ====================================================================== -->
+  <aside class="rail" aria-label="Primary site navigation">
+    <div>
+      <a class="rail__brand" href="#top" aria-label="Achraf Ouazzani Chahidi home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="rail__brand-meta">
+          <span class="rail__brand-name">ACHUX21</span>
+          <span class="rail__brand-host">achux.xyz</span>
+        </span>
+      </a>
+
+      <nav class="rail__nav" aria-label="Layers">
+        <p class="rail__nav-label">Layers</p>
+        <ul class="rail__list">
+          <li>
+            <a class="rail__link" href="#top" aria-current="true">
+              <span class="rail__link-num">00</span>
+              <span class="rail__link-slug">wired</span>
+              <span class="rail__link-key">/</span>
+            </a>
+          </li>
+          <li>
+            <a class="rail__link" href="#whoami">
+              <span class="rail__link-num">01</span>
+              <span class="rail__link-slug">whoami</span>
+              <span class="rail__link-key">F1ux</span>
+            </a>
+          </li>
+          <li>
+            <a class="rail__link" href="#record">
+              <span class="rail__link-num">02</span>
+              <span class="rail__link-slug">record</span>
+              <span class="rail__link-key">CTFs</span>
+            </a>
+          </li>
+          <li>
+            <a class="rail__link" href="#bugs">
+              <span class="rail__link-num">03</span>
+              <span class="rail__link-slug">bugs</span>
+              <span class="rail__link-key">ACH21</span>
+            </a>
+          </li>
+          <li>
+            <a class="rail__link" href="#work">
+              <span class="rail__link-num">04</span>
+              <span class="rail__link-slug">work</span>
+              <span class="rail__link-key">4</span>
+            </a>
+          </li>
+          <li>
+            <a class="rail__link" href="#writeups">
+              <span class="rail__link-num">05</span>
+              <span class="rail__link-slug">writeups</span>
+              <span class="rail__link-key">28</span>
+            </a>
+          </li>
+          <li>
+            <a class="rail__link" href="#contact">
+              <span class="rail__link-num">06</span>
+              <span class="rail__link-slug">contact</span>
+              <span class="rail__link-key">@</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="rail__foot">
+      <div class="rail__socials" aria-label="External profiles">
+        <a class="icon-btn" href="https://github.com/ACHUX21" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg>
+        </a>
+        <a class="icon-btn" href="https://bugcrowd.com/h/ACH21" target="_blank" rel="noopener noreferrer" aria-label="Bugcrowd">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h8"/><path d="M12 2v4"/><rect x="7" y="8" width="10" height="11" rx="5"/><path d="M7 12H3"/><path d="M21 12h-4"/><path d="M7.5 16 4 19"/><path d="M16.5 16 20 19"/><path d="M7.5 9.5 4.5 7"/><path d="M16.5 9.5 19.5 7"/></svg>
+        </a>
+        <a class="icon-btn" href="https://ctftime.org/team/417727" target="_blank" rel="noopener noreferrer" aria-label="CTFtime F1ux">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 9.5 4.5-1 8-4.5 8-9.5V7l-8-4Z"/><circle cx="12" cy="12" r="2.2"/></svg>
+        </a>
+        <a class="icon-btn" href="https://blog.achux.xyz" target="_blank" rel="noopener noreferrer" aria-label="Writeups Blog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+        </a>
+      </div>
+      <div class="rail__loc">
+        <span>大连 · Dalian</span>
+        <span>UTC+8</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       DEDICATED FIXED TELEMETRY TOPBAR + LIVE HTTP HEADERS POPOVER
+       ====================================================================== -->
+  <header class="topbar" aria-label="Live telemetry bar">
+    <div class="topbar__left">
+      <a class="topbar__mobile-brand" href="#top" aria-label="Achraf Ouazzani Chahidi home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+      </a>
+      <button id="headers-toggle" class="topbar__layer" type="button" aria-expanded="false" aria-controls="headers-popover" title="Inspect live HTTP response headers">
+        <span id="topbar-req" class="topbar__method">GET / HTTP/1.1</span>
+        <span class="topbar__sep topbar__sep--req" aria-hidden="true">·</span>
+        <span id="topbar-layer" class="topbar__layer-id">LAYER:00</span>
+        <span id="topbar-slug">hero</span>
+        <span class="topbar__sep topbar__sep--req" aria-hidden="true">·</span>
+        <span class="topbar__status-code">200 OK</span>
+      </button>
+    </div>
+
+    <div class="topbar__right">
+      <span class="topbar__clock" title="Local time in Dalian (Asia/Shanghai)">
+        <time id="dalian-clock">--:--:--</time>
+        <span class="topbar__tz">UTC+8</span>
+      </span>
+
+      <button id="crt-toggle" class="topbar__btn topbar__btn--crt" type="button" aria-pressed="false" title="Toggle subtle CRT scanlines">
+        <span>CRT</span>
+      </button>
+
+      <button id="theme-toggle" class="topbar__btn" type="button" aria-pressed="false" aria-label="Switch to Archival Paper light theme">
+        <span class="theme-glyph" aria-hidden="true">◑</span>
+        <span class="topbar__btn-label--theme">Dusk</span>
+      </button>
+
+      <button id="cli-open" class="topbar__btn topbar__btn--cli" type="button" data-open-cli aria-label="Open interactive wire CLI">
+        <span>&gt;_</span>
+        <kbd>/</kbd>
+      </button>
+
+      <button id="nav-open" class="topbar__btn topbar__btn--menu" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+        Menu
+      </button>
+    </div>
+
+    <div id="scroll-progress" class="topbar__progress" aria-hidden="true"></div>
+  </header>
+
+  <section id="headers-popover" class="headers-popover" role="dialog" aria-label="Live HTTP response headers" aria-hidden="true">
+    <div class="headers-popover__bar">
+      <span id="hdr-route">GET / HTTP/1.1</span>
+      <button id="headers-close" class="cli__close" type="button">Close</button>
+    </div>
+    <div class="headers-popover__body">
+      <div class="headers-popover__row"><span class="headers-popover__k">Status:</span><span id="hdr-status" class="headers-popover__v" style="color: var(--console-signal);">200 OK</span></div>
+      <div class="headers-popover__row"><span class="headers-popover__k">X-Wired-Layer:</span><span id="hdr-layer" class="headers-popover__v" style="color: var(--console-accent);">LAYER:00 (hero)</span></div>
+      <div class="headers-popover__row"><span class="headers-popover__k">X-Operator:</span><span class="headers-popover__v">ACHUX21 / Bugcrowd ACH21</span></div>
+      <div class="headers-popover__row"><span class="headers-popover__k">X-Team:</span><span class="headers-popover__v">F1ux · Member</span></div>
+      <div class="headers-popover__row"><span class="headers-popover__k">X-Cert:</span><span class="headers-popover__v">INE eJPTv2 (ID 89951440)</span></div>
+      <div class="headers-popover__row"><span class="headers-popover__k">X-Origin:</span><span class="headers-popover__v">大连 Dalian (UTC+8) ← Casablanca</span></div>
+      <div class="headers-popover__row"><span class="headers-popover__k">X-Theme:</span><span id="hdr-theme" class="headers-popover__v">dusk</span></div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       MOBILE NAVIGATION DRAWER
+       ====================================================================== -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="drawer__title">Layers · achux.xyz</span>
+      <button id="nav-close" class="drawer__close" type="button">Close</button>
+    </div>
+    <nav class="drawer__nav" aria-label="Mobile sections">
+      <a class="drawer__link" href="#top" aria-current="true"><span class="drawer__link-num">00</span><span>wired</span></a>
+      <a class="drawer__link" href="#whoami"><span class="drawer__link-num">01</span><span>whoami</span></a>
+      <a class="drawer__link" href="#record"><span class="drawer__link-num">02</span><span>record</span></a>
+      <a class="drawer__link" href="#bugs"><span class="drawer__link-num">03</span><span>bugs</span></a>
+      <a class="drawer__link" href="#work"><span class="drawer__link-num">04</span><span>work</span></a>
+      <a class="drawer__link" href="#writeups"><span class="drawer__link-num">05</span><span>writeups</span></a>
+      <a class="drawer__link" href="#contact"><span class="drawer__link-num">06</span><span>contact</span></a>
+    </nav>
+    <div class="drawer__foot">
+      <div class="rail__socials">
+        <a class="icon-btn" href="https://github.com/ACHUX21" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg>
+        </a>
+        <a class="icon-btn" href="https://bugcrowd.com/h/ACH21" target="_blank" rel="noopener noreferrer" aria-label="Bugcrowd">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h8"/><path d="M12 2v4"/><rect x="7" y="8" width="10" height="11" rx="5"/><path d="M7 12H3"/><path d="M21 12h-4"/><path d="M7.5 16 4 19"/><path d="M16.5 16 20 19"/><path d="M7.5 9.5 4.5 7"/><path d="M16.5 9.5 19.5 7"/></svg>
+        </a>
+        <a class="icon-btn" href="https://ctftime.org/team/417727" target="_blank" rel="noopener noreferrer" aria-label="CTFtime">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 9.5 4.5-1 8-4.5 8-9.5V7l-8-4Z"/><circle cx="12" cy="12" r="2.2"/></svg>
+        </a>
+        <a class="icon-btn" href="https://blog.achux.xyz" target="_blank" rel="noopener noreferrer" aria-label="Blog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+        </a>
+      </div>
+      <div class="rail__loc">
+        <span>大连 · Dalian</span>
+        <span>21@achux.xyz</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       MAIN CONTENT
+       ====================================================================== -->
+  <main id="main-content" class="main">
+
+    <!-- LAYER:00 — HERO (Violet Dusk Plate + Live Catenary Wire Canvas) -->
+    <section id="top" class="hero" aria-label="Introduction">
+      <div class="hero__media" aria-hidden="true">
+        <picture>
+          <source srcset="/images/plate-dalian.webp" type="image/webp" />
+          <img
+            class="hero__img"
+            src="/images/plate-dalian.jpg"
+            alt="Utility poles and sagging power lines over a residential street in Dalian at violet dusk. One apartment window is lit. No people."
+            width="1344"
+            height="756"
+            fetchpriority="high"
+          />
+        </picture>
+        <div class="hero__scrim"></div>
+      </div>
+
+      <canvas id="wired-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <div class="hero__top-meta">
+          <div class="hero__proto">
+            <strong>GET / HTTP/1.1</strong>
+            <span class="accent">LAYER:00</span>
+            <span class="ok">200 OK</span>
+          </div>
+          <span class="hero__plate-caption">plate 01 · 18:40 · 大连 Dalian</span>
+        </div>
+
+        <div class="hero__body">
+          <h1 class="hero__h1">Achraf Ouazzani Chahidi</h1>
+
+          <p class="hero__role-line" aria-live="off">
+            <span class="hero__role-prefix" aria-hidden="true">&gt;</span>
+            <span id="role-word" class="hero__role-word">Web security</span>
+          </p>
+
+          <p class="hero__tagline">
+            Web bugs, CTF challenges, writeups. Dalian, from Casablanca.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--hero-primary" href="#writeups">Inspect writeups</a>
+            <a class="btn btn--hero" href="#work">Try packguard lab</a>
+            <button class="btn btn--hero" type="button" data-open-cli>Open wire CLI (/)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="signal-strip" aria-label="Verified highlights">
+        <div class="signal-strip__inner">
+          <a class="signal-stat" href="#record">
+            <span class="signal-stat__val signal-stat__val--accent">3× 1st</span>
+            <span class="signal-stat__label">Moroccan CTFs · 2025</span>
+          </a>
+          <a class="signal-stat" href="#bugs">
+            <span class="signal-stat__val">$2,300</span>
+            <span class="signal-stat__label">Disclosed bounties (USD)</span>
+          </a>
+          <a class="signal-stat" href="#writeups">
+            <span class="signal-stat__val">28</span>
+            <span class="signal-stat__label">Published writeups</span>
+          </a>
+          <a class="signal-stat" href="#whoami">
+            <span class="signal-stat__val">eJPTv2</span>
+            <span class="signal-stat__label">INE · F1ux member</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER:01 — WHOAMI -->
+    <section id="whoami" class="section" aria-labelledby="whoami-heading">
+      <div class="section__inner reveal">
+        <div class="proto-bar">
+          <span class="proto-bar__req">GET /whoami HTTP/1.1</span>
+          <span class="proto-bar__meta">
+            <span class="proto-bar__layer">LAYER:01</span>
+            <span class="proto-bar__ok">200 OK</span>
+            <span>· F1ux</span>
+          </span>
+        </div>
+
+        <div class="section__head">
+          <div class="section__title-group">
+            <span class="section__index">01</span>
+            <h2 id="whoami-heading" class="section__title">Hi there</h2>
+          </div>
+          <span class="mono" style="font-size: 0.8125rem; color: var(--ink-muted);">大连 · Dalian · UTC+8</span>
+        </div>
+
+        <div class="whoami-grid">
+          <div>
+            <p class="whoami__lead">
+              I study computer science at Dalian Polytechnic University and work IT support there.
+              Most of my time goes into web apps: auth, access control, injection, and whatever else a request can reach.
+            </p>
+
+            <blockquote class="whoami__quote">
+              <p class="whoami__quote-text">meow~ lost in the wired</p>
+              <footer class="whoami__quote-cite">F1ux bio · ACHUX21 · Member</footer>
+            </blockquote>
+
+            <!-- Live Dual-Timezone Telemetry Bridge -->
+            <div class="tz-bridge" aria-label="Live Dalian and Casablanca clocks">
+              <div class="tz-node">
+                <span class="tz-node__city">大连 · Dalian (Current)</span>
+                <time id="tz-dalian-time" class="tz-node__time">--:--:--</time>
+                <span class="tz-node__sub">UTC+8 · DPU</span>
+              </div>
+              <div class="tz-bridge__link" aria-hidden="true">
+                <span>wired</span>
+                <span class="tz-bridge__wire"></span>
+                <span>+7h</span>
+              </div>
+              <div class="tz-node tz-node--right">
+                <span class="tz-node__city">الدار البيضاء · Casablanca</span>
+                <time id="tz-casa-time" class="tz-node__time">--:--:--</time>
+                <span class="tz-node__sub">UTC+1 · Origin</span>
+              </div>
+            </div>
+
+            <div class="focus-surfaces">
+              <p class="focus-surfaces__label">Primary attack surfaces — jump to trace</p>
+              <div class="focus-surfaces__list">
+                <a class="tag tag--interactive" href="#writeups">SSRF &amp; Docker socket ↘</a>
+                <a class="tag tag--interactive" href="#trace-uoft">CMDi &amp; Cache deception ↘</a>
+                <a class="tag tag--interactive" href="#trace-usc">SQLite3 UPSERT injection ↘</a>
+                <span class="tag">Authentication</span>
+                <span class="tag">Access control</span>
+              </div>
+            </div>
+          </div>
+
+          <dl class="ledger">
+            <div class="ledger__row">
+              <dt class="ledger__key">Dalian</dt>
+              <dd class="ledger__val">
+                BSc Computer Science, Dalian Polytechnic University (2025–2029).
+                IT Support Specialist, DPU (Apr 2026–).
+              </dd>
+            </div>
+            <div class="ledger__row">
+              <dt class="ledger__key">Swift IT</dt>
+              <dd class="ledger__val">
+                Junior Penetration Tester, Casablanca (Jan–Mar 2025).
+              </dd>
+            </div>
+            <div class="ledger__row">
+              <dt class="ledger__key">eJPTv2</dt>
+              <dd class="ledger__val">
+                <a class="inline-link" href="https://certs.ine.com/b1e71810-8c7d-45d1-a860-0766446b8171" target="_blank" rel="noopener noreferrer">
+                  INE · ID 89951440 · valid to Dec 2026 <span class="ext-arrow" aria-hidden="true">↗</span>
+                </a>
+                <div class="ledger__sub">
+                  <button class="copy-mini" type="button" data-copy="89951440" data-copy-label="Copied INE credential ID 89951440">
+                    Copy ID
+                  </button>
+                  <span>certs.ine.com</span>
+                </div>
+              </dd>
+            </div>
+            <div class="ledger__row">
+              <dt class="ledger__key">F1ux</dt>
+              <dd class="ledger__val">
+                <a class="inline-link" href="https://blog.f1ux.team/members/" target="_blank" rel="noopener noreferrer">
+                  Member, listed as ACHUX21 <span class="ext-arrow" aria-hidden="true">↗</span>
+                </a>
+                <div class="ledger__sub">
+                  <span>blog.f1ux.team</span>
+                </div>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER:02 — RECORD -->
+    <section id="record" class="section" aria-labelledby="record-heading">
+      <div class="section__inner reveal">
+        <div class="proto-bar">
+          <span class="proto-bar__req">GET /record HTTP/1.1</span>
+          <span class="proto-bar__meta">
+            <span class="proto-bar__layer">LAYER:02</span>
+            <span class="proto-bar__ok">200 OK</span>
+          </span>
+        </div>
+
+        <div class="section__head">
+          <div class="section__title-group">
+            <span class="section__index">02</span>
+            <h2 id="record-heading" class="section__title">Record</h2>
+          </div>
+          <a class="btn btn--sm" href="https://blog.achux.xyz" target="_blank" rel="noopener noreferrer">
+            All 28 writeups <span class="ext-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <p class="record__intro">
+          Three firsts in 2025 with PLOTONEA. Second in the Cyber Odyssey 2024 open division with L3AK MA.
+        </p>
+
+        <!-- Proportional Team Prize Distribution Bar (80,000 DH) -->
+        <div class="prize-meter" aria-label="Team prize breakdown across 4 Moroccan podiums">
+          <div class="prize-meter__head">
+            <span>PODIUM PRIZE DISTRIBUTION (HOVER OR CLICK TO HIGHLIGHT)</span>
+            <span class="prize-meter__total">80,000 DH combined</span>
+          </div>
+          <div class="prize-meter__bar">
+            <button class="prize-seg prize-seg--odyssey" type="button" data-prize-target="pl-odyssey" aria-label="Cyber Odyssey 2024: 40,000 DH (50%)"></button>
+            <button class="prize-seg prize-seg--aisec" type="button" data-prize-target="pl-aisec" aria-label="AISEC CTF: 16,000 DH (20%)"></button>
+            <button class="prize-seg prize-seg--mcsc" type="button" data-prize-target="pl-mcsc" aria-label="MCSC v12: 15,000 DH (18.75%)"></button>
+            <button class="prize-seg prize-seg--ideh" type="button" data-prize-target="pl-ideh" aria-label="IDEH v6 CTF: 9,000 DH (11.25%)"></button>
+          </div>
+          <div class="prize-meter__legend">
+            <button class="prize-legend-item" type="button" data-prize-target="pl-odyssey"><span class="prize-swatch" style="background: var(--accent-strong);"></span>Cyber Odyssey · 40k DH</button>
+            <button class="prize-legend-item" type="button" data-prize-target="pl-aisec"><span class="prize-swatch" style="background: var(--accent);"></span>AISEC · 16k DH</button>
+            <button class="prize-legend-item" type="button" data-prize-target="pl-mcsc"><span class="prize-swatch" style="background: #9b7ede;"></span>MCSC v12 · 15k DH</button>
+            <button class="prize-legend-item" type="button" data-prize-target="pl-ideh"><span class="prize-swatch" style="background: #7760ad;"></span>IDEH v6 · 9k DH</button>
+          </div>
+        </div>
+
+        <div id="record-marks" class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Filter CTF placements">
+            <button class="filter-tab" type="button" data-record-filter="all" aria-pressed="true">All (5)</button>
+            <button class="filter-tab" type="button" data-record-filter="first" aria-pressed="false">1st Place (3)</button>
+            <button class="filter-tab" type="button" data-record-filter="2025" aria-pressed="false">2025 (3)</button>
+            <button class="filter-tab" type="button" data-record-filter="2024" aria-pressed="false">2024 (2)</button>
+          </div>
+          <span id="record-filter-count" class="filter-bar__note">Showing 5 of 5 placements · 80,000 DH team prizes</span>
+        </div>
+
+        <div class="placements-grid">
+          <article id="pl-mcsc" class="placement-card surface-track" data-placement data-rank="1st" data-year="2025">
+            <div class="placement-card__top">
+              <span class="placement-card__rank placement-card__rank--first">1st</span>
+              <span class="placement-card__prize">15,000 DH</span>
+            </div>
+            <div>
+              <h3 class="placement-card__title">MCSC v12</h3>
+              <p class="placement-card__meta">
+                <span>INSEC ENSIAS</span>
+                <span>·</span>
+                <span class="tag tag--accent">PLOTONEA</span>
+                <span>Apr 2025</span>
+              </p>
+            </div>
+          </article>
+
+          <article id="pl-ideh" class="placement-card surface-track" data-placement data-rank="1st" data-year="2025">
+            <div class="placement-card__top">
+              <span class="placement-card__rank placement-card__rank--first">1st</span>
+              <span class="placement-card__prize">9,000 DH</span>
+            </div>
+            <div>
+              <h3 class="placement-card__title">IDEH v6 CTF</h3>
+              <p class="placement-card__meta">
+                <span>Akasec / CIT INPT</span>
+                <span>·</span>
+                <span class="tag tag--accent">PLOTONEA</span>
+                <span>Apr 2025</span>
+              </p>
+            </div>
+          </article>
+
+          <article id="pl-aisec" class="placement-card surface-track" data-placement data-rank="1st" data-year="2025">
+            <div class="placement-card__top">
+              <span class="placement-card__rank placement-card__rank--first">1st</span>
+              <span class="placement-card__prize">16,000 DH</span>
+            </div>
+            <div>
+              <h3 class="placement-card__title">AISEC CTF</h3>
+              <p class="placement-card__meta">
+                <span>ENSA / GCDSTE</span>
+                <span>·</span>
+                <span class="tag tag--accent">PLOTONEA</span>
+                <span>May 2025</span>
+              </p>
+            </div>
+          </article>
+
+          <article id="pl-odyssey" class="placement-card surface-track" data-placement data-rank="2nd" data-year="2024">
+            <div class="placement-card__top">
+              <span class="placement-card__rank">2nd</span>
+              <span class="placement-card__prize">40,000 DH</span>
+            </div>
+            <div>
+              <h3 class="placement-card__title">Cyber Odyssey 2024 — Open Division</h3>
+              <p class="placement-card__meta">
+                <span>Akasec</span>
+                <span>·</span>
+                <span class="tag">L3AK MA</span>
+                <span>Dec 2024</span>
+              </p>
+            </div>
+          </article>
+
+          <article id="pl-htb" class="placement-card placement-card--wide surface-track" data-placement data-rank="14th" data-year="2024">
+            <div style="display: flex; align-items: baseline; gap: 1.15rem; flex-wrap: wrap;">
+              <span class="placement-card__rank placement-card__rank--compact">14th</span>
+              <h3 class="placement-card__title">HTB Cyber Apocalypse 2024: Hacker Royale</h3>
+            </div>
+            <p class="placement-card__meta" style="margin-top: 0;">
+              <span class="tag">L3ak</span>
+              <span>Global · 2024</span>
+            </p>
+          </article>
+        </div>
+
+        <p class="record__fine">DH amounts are team prizes.</p>
+
+        <div class="authored-grid">
+          <div class="authored-block">
+            <span class="authored-block__kicker">Challenge Authoring</span>
+            <p class="authored-block__text">
+              Co-authored the L3akCTF web challenge
+              <a class="inline-link" href="https://kashmir54.github.io/ctfs/L3akCTF2024/" target="_blank" rel="noopener noreferrer">
+                PEPE <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              with S1mple, and wrote and hosted the web challenges for GCDSTE Secure Tech × 0xNox, Dec 2024.
+            </p>
+          </div>
+          <div class="authored-block">
+            <span class="authored-block__kicker">Community &amp; Organization</span>
+            <p class="authored-block__text">
+              <strong style="color: var(--ink); font-weight: 500;">ISGI Casablanca / OFPPT</strong> —
+              Organized and built the challenges for the school CTF.
+            </p>
+          </div>
+        </div>
+
+        <div class="subhead-row">
+          <h3 class="subhead">Teams &amp; Rosters</h3>
+        </div>
+
+        <ul class="roster">
+          <li class="roster__row">
+            <span class="roster__name">
+              F1ux
+              <span class="tag tag--signal">Active</span>
+            </span>
+            <span class="roster__role">Current member, listed as ACHUX21 · Member</span>
+            <span class="roster__links">
+              <a class="inline-link" href="https://blog.f1ux.team/members/" target="_blank" rel="noopener noreferrer">members ↗</a>
+              <a class="inline-link" href="https://ctftime.org/team/417727" target="_blank" rel="noopener noreferrer">CTFtime ↗</a>
+            </span>
+          </li>
+          <li class="roster__row">
+            <span class="roster__name">PLOTONEA</span>
+            <span class="roster__role">2025 Moroccan national CTFs (3 wins)</span>
+            <span class="roster__links"></span>
+          </li>
+          <li class="roster__row">
+            <span class="roster__name">L3AK MA</span>
+            <span class="roster__role">Cyber Odyssey 2024 line-up</span>
+            <span class="roster__links"></span>
+          </li>
+          <li class="roster__row">
+            <span class="roster__name">L3ak</span>
+            <span class="roster__role">Former member (CTFtime roster)</span>
+            <span class="roster__links">
+              <a class="inline-link" href="https://ctftime.org/team/220336" target="_blank" rel="noopener noreferrer">CTFtime ↗</a>
+            </span>
+          </li>
+          <li class="roster__row">
+            <span class="roster__name">Akasec</span>
+            <span class="roster__role">Former member on CTFtime roster</span>
+            <span class="roster__links">
+              <a class="inline-link" href="https://ctftime.org/team/107202" target="_blank" rel="noopener noreferrer">CTFtime ↗</a>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LAYER:03 — BUGS -->
+    <section id="bugs" class="section" aria-labelledby="bugs-heading">
+      <div class="section__inner reveal">
+        <div class="proto-bar">
+          <span class="proto-bar__req">GET /bugs HTTP/1.1</span>
+          <span class="proto-bar__meta">
+            <span class="proto-bar__layer">LAYER:03</span>
+            <span class="proto-bar__ok">200 OK</span>
+            <span>· ACH21</span>
+          </span>
+        </div>
+
+        <div class="section__head">
+          <div class="section__title-group">
+            <span class="section__index">03</span>
+            <h2 id="bugs-heading" class="section__title">Bugs</h2>
+          </div>
+          <a class="btn btn--sm" href="https://bugcrowd.com/h/ACH21" target="_blank" rel="noopener noreferrer">
+            Bugcrowd profile <span class="ext-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="bugs-grid">
+          <article class="bug-card surface-track">
+            <div>
+              <div class="bug-card__head">
+                <h3 class="bug-card__target">Viator</h3>
+                <span class="tag tag--danger">High</span>
+              </div>
+              <div class="bug-card__meta">
+                <span>Bugcrowd · ACH21</span>
+                <span>·</span>
+                <span>accepted 10 Aug 2026</span>
+              </div>
+              <p class="bug-card__desc">
+                The program fixed it. Bugcrowd has not published the vulnerability class, so neither do I.
+              </p>
+            </div>
+            <div class="bug-card__foot">
+              <div>
+                <span class="bug-card__bounty-label">Bounty awarded</span>
+                <span class="bug-card__bounty">$2,150 USD</span>
+              </div>
+              <a class="btn btn--sm" href="https://bugcrowd.com/h/ACH21" target="_blank" rel="noopener noreferrer">
+                Verify on Bugcrowd <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bug-card surface-track">
+            <div>
+              <div class="bug-card__head">
+                <h3 class="bug-card__target">Undisclosed Moroccan company</h3>
+                <span class="tag tag--orchid">P4</span>
+              </div>
+              <div class="bug-card__meta">
+                <span>Private disclosure</span>
+                <span>·</span>
+                <span>Unpublished</span>
+              </div>
+              <p class="bug-card__desc">
+                Unpublished. The company name is not shared.
+              </p>
+            </div>
+            <div class="bug-card__foot">
+              <div>
+                <span class="bug-card__bounty-label">Bounty awarded</span>
+                <span class="bug-card__bounty">$150 USD</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="bounty-bar" aria-hidden="true">
+          <div class="bounty-bar__high"></div>
+          <div class="bounty-bar__p4"></div>
+        </div>
+
+        <div class="bugs-summary">
+          <span>2 disclosed engagements · $2,300 USD total bounty (93.5% High / 6.5% P4)</span>
+          <span>Coordinated disclosure — unpublished classes stay confidential</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER:04 — WORK (Interactive packguard Pipeline Lab + Project Index) -->
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="section__inner reveal">
+        <div class="proto-bar">
+          <span class="proto-bar__req">GET /work HTTP/1.1</span>
+          <span class="proto-bar__meta">
+            <span class="proto-bar__layer">LAYER:04</span>
+            <span class="proto-bar__ok">200 OK</span>
+            <span>· 4 projects</span>
+          </span>
+        </div>
+
+        <div class="section__head">
+          <div class="section__title-group">
+            <span class="section__index">04</span>
+            <h2 id="work-heading" class="section__title">Work</h2>
+          </div>
+
+          <div class="filter-tabs" role="group" aria-label="Filter projects">
+            <button class="filter-tab" type="button" data-work-filter="all" aria-pressed="true">All (4)</button>
+            <button class="filter-tab" type="button" data-work-filter="security" aria-pressed="false">Security Tools (2)</button>
+            <button class="filter-tab" type="button" data-work-filter="platform" aria-pressed="false">Platforms (2)</button>
+          </div>
+        </div>
+
+        <!-- Featured Project: packguard + Interactive Pipeline Simulator -->
+        <article class="featured-project surface-track" data-work-cat="security">
+          <div class="featured-project__top">
+            <div>
+              <p class="featured-project__kicker">Featured Security Tool</p>
+              <h3 class="featured-project__name">packguard</h3>
+              <p class="featured-project__desc">
+                Scans npm and PyPI packages before install. Static analysis, typosquat checks, and a local Ollama model. Nothing leaves the machine.
+              </p>
+            </div>
+            <a class="btn btn--primary" href="https://github.com/ACHUX21/packguard" target="_blank" rel="noopener noreferrer">
+              View code on GitHub <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="pipeline" aria-label="packguard local scan pipeline">
+            <div class="pipeline__step" data-pg-stage="0">
+              <div class="pipeline__head">
+                <span class="pipeline__num">STAGE 01</span>
+                <span class="pipeline__state">IDLE</span>
+              </div>
+              <span class="pipeline__title">Static analysis</span>
+              <span class="pipeline__detail">Inspects install hooks and suspicious code patterns pre-install.</span>
+            </div>
+            <div class="pipeline__step" data-pg-stage="1">
+              <div class="pipeline__head">
+                <span class="pipeline__num">STAGE 02</span>
+                <span class="pipeline__state">IDLE</span>
+              </div>
+              <span class="pipeline__title">Typosquat checks</span>
+              <span class="pipeline__detail">Flags deceptive package names across npm and PyPI registries.</span>
+            </div>
+            <div class="pipeline__step" data-pg-stage="2">
+              <div class="pipeline__head">
+                <span class="pipeline__num">STAGE 03</span>
+                <span class="pipeline__state">IDLE</span>
+              </div>
+              <span class="pipeline__title">Local Ollama model</span>
+              <span class="pipeline__detail">On-device triage — zero telemetry, nothing leaves the machine.</span>
+            </div>
+          </div>
+
+          <div class="pg-lab" aria-label="Interactive packguard local scan simulation">
+            <div class="pg-lab__bar">
+              <span class="pg-lab__label">INTERACTIVE PIPELINE SIMULATION · CLICK A SAMPLE PACKAGE</span>
+              <div class="pg-lab__samples" role="group" aria-label="Sample packages to test">
+                <button class="pg-sample-btn" type="button" data-pg-sample="express" aria-pressed="false">express (npm)</button>
+                <button class="pg-sample-btn" type="button" data-pg-sample="typosquat" aria-pressed="false">expres-js (typosquat)</button>
+                <button class="pg-sample-btn" type="button" data-pg-sample="hook" aria-pressed="false">py-utils-helper (PyPI hook)</button>
+              </div>
+            </div>
+            <div id="pg-lab-out" class="pg-lab__out" aria-live="polite"><span class="pg-out--muted">$ packguard --offline --ready</span>
+<span class="pg-out--muted">Select a sample package above (or run "scan typosquat" in the Wire CLI) to watch the 3-stage local scan execute.</span></div>
+          </div>
+
+          <div class="featured-project__foot">
+            <div class="stack-list">
+              <span class="tag">npm</span>
+              <span class="tag">PyPI</span>
+              <span class="tag">Static Analysis</span>
+              <span class="tag">Local Ollama</span>
+            </div>
+            <span class="mono" style="font-size: 0.78125rem; color: var(--ink-muted);">github.com/ACHUX21/packguard</span>
+          </div>
+        </article>
+
+        <!-- Additional Projects -->
+        <div class="project-list">
+          <article class="project-row" data-work-cat="security">
+            <div class="project-row__title-wrap">
+              <h3 class="project-row__name">checker-CVE-2024-6387</h3>
+            </div>
+            <div>
+              <p class="project-row__desc">
+                Checks OpenSSH hosts for regreSSHion (CVE-2024-6387). Takes IPs, domains, or CIDR ranges. Threaded, with version exclusion.
+              </p>
+              <code class="project-row__cmd">$ python3 checker.py 10.0.0.0/24 --threads 32</code>
+              <div class="project-row__stack">
+                <span class="tag">Python</span>
+                <span class="tag">threading</span>
+                <span class="tag">OpenSSH</span>
+              </div>
+            </div>
+            <div class="project-row__links">
+              <a class="btn btn--sm" href="https://github.com/ACHUX21/checker-CVE-2024-6387" target="_blank" rel="noopener noreferrer">
+                Code <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-row" data-work-cat="platform">
+            <div class="project-row__title-wrap">
+              <h3 class="project-row__name">CTF-Archive</h3>
+              <span class="tag">PRIVATE</span>
+            </div>
+            <div>
+              <p class="project-row__desc">
+                Flask app for archived CTF challenges: search, solves, bookmarks, writeups, chat. Private repo. No public demo.
+              </p>
+              <div class="project-row__stack">
+                <span class="tag">Flask</span>
+                <span class="tag">SQLAlchemy</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Socket.IO</span>
+                <span class="tag">Redis</span>
+              </div>
+            </div>
+            <div class="project-row__links">
+              <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);">Internal</span>
+            </div>
+          </article>
+
+          <article class="project-row" data-work-cat="platform">
+            <div class="project-row__title-wrap">
+              <h3 class="project-row__name">blog.achux.xyz</h3>
+              <span class="tag tag--accent">28 writeups</span>
+            </div>
+            <div>
+              <p class="project-row__desc">
+                28 writeups. HackTheBox, TryHackMe, Root-Me, and CTFs including 1337 Local CTF, PearlCTF, UofTCTF, USC-CTF.
+              </p>
+              <div class="project-row__stack">
+                <span class="tag">Astro</span>
+                <span class="tag">Svelte</span>
+                <span class="tag">Tailwind</span>
+              </div>
+            </div>
+            <div class="project-row__links">
+              <a class="btn btn--sm" href="https://github.com/ACHUX21/blog.achux.xyz" target="_blank" rel="noopener noreferrer">
+                Code <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="btn btn--sm" href="https://blog.achux.xyz" target="_blank" rel="noopener noreferrer">
+                Site <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER:05 — WRITEUPS (INTERACTIVE REQUEST / RESPONSE REPLAY + KILL-CHAIN) -->
+    <section id="writeups" class="section" aria-labelledby="writeups-heading">
+      <div class="section__inner reveal">
+        <div class="proto-bar">
+          <span class="proto-bar__req">GET /writeups HTTP/1.1</span>
+          <span class="proto-bar__meta">
+            <span class="proto-bar__layer">LAYER:05</span>
+            <span class="proto-bar__ok">200 OK</span>
+            <span>· 3 requests</span>
+          </span>
+        </div>
+
+        <div class="section__head">
+          <div class="section__title-group">
+            <span class="section__index">05</span>
+            <h2 id="writeups-heading" class="section__title">Writeups</h2>
+          </div>
+          <span class="mono" style="font-size: 0.78125rem; color: var(--ink-muted);">Switch HTTP / HEX / cURL, replay responses, or step the chain</span>
+        </div>
+
+        <div class="writeups-list">
+
+          <!-- Trace 1: PearlCTF 2025 -->
+          <article id="trace-pearl" class="trace-card">
+            <div class="trace-card__head">
+              <div>
+                <div class="trace-card__kicker">
+                  <span>PearlCTF 2025</span>
+                  <span>·</span>
+                  <span class="tag tag--accent">SSRF → Escape</span>
+                </div>
+                <h3 class="trace-card__title">
+                  <a href="https://blog.achux.xyz/posts/pearlctf/" target="_blank" rel="noopener noreferrer">
+                    SSRF to Docker socket → container escape <span class="ext-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </h3>
+              </div>
+              <a class="btn btn--sm" href="https://blog.achux.xyz/posts/pearlctf/" target="_blank" rel="noopener noreferrer">
+                Read writeup <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="wire is-annotated" data-trace="pearlctf">
+              <div class="wire__bar">
+                <div class="wire__tabs" role="tablist" aria-label="PearlCTF payload format">
+                  <button class="wire__tab" type="button" role="tab" data-view="http" aria-selected="true">HTTP</button>
+                  <button class="wire__tab" type="button" role="tab" data-view="hex" aria-selected="false">HEX</button>
+                  <button class="wire__tab" type="button" role="tab" data-view="curl" aria-selected="false">cURL</button>
+                </div>
+                <div class="wire__tools">
+                  <button class="wire__tool-btn wire__tool-btn--replay" type="button" data-action="replay-trace">▶ Replay</button>
+                  <button class="wire__tool-btn" type="button" data-action="toggle-vector" aria-pressed="true">Highlight vector</button>
+                  <button class="wire__tool-btn" type="button" data-action="copy-trace">Copy</button>
+                </div>
+              </div>
+              <div class="wire__body" tabindex="0" aria-label="PearlCTF 2025 raw HTTP request">
+                <div class="wire__row"><span class="wire__off">0000</span><span class="wire__line"><span class="tok-method">POST</span> / HTTP/1.1</span></div>
+                <div class="wire__row"><span class="wire__off">0010</span><span class="wire__line"><span class="tok-hkey">Host:</span> tic-tac-toe-2be65176aac79f13.ctf.pearlctf.in</span></div>
+                <div class="wire__row"><span class="wire__off">0043</span><span class="wire__line"><span class="tok-hkey">Content-Type:</span> application/json</span></div>
+                <div class="wire__row"><span class="wire__off">0062</span><span class="wire__line"> </span></div>
+                <div class="wire__row"><span class="wire__off">0063</span><span class="wire__line">&#123; "state": "_________", "api": &#123;"http://": <mark class="wire__vector">"http://127.0.0.1:2375/info#"</mark>&#125;, "action": "get" &#125;</span></div>
+              </div>
+              <div class="wire__response" aria-live="polite">
+                <div class="wire__res-head"><span class="wire__res-status"></span><span class="wire__res-lat"></span></div>
+                <pre class="wire__res-code"></pre>
+                <div class="timing-bar"><div class="timing-bar__fill"></div></div>
+              </div>
+            </div>
+
+            <div class="killchain" aria-label="PearlCTF 2025 walkthrough steps">
+              <div class="killchain__steps" role="group">
+                <button class="kc-step" type="button" aria-pressed="true"><span class="kc-step__num">STEP 01</span><span class="kc-step__title">Redirect API target</span></button>
+                <button class="kc-step" type="button" aria-pressed="false"><span class="kc-step__num">STEP 02</span><span class="kc-step__title">Enumerate Docker daemon</span></button>
+                <button class="kc-step" type="button" aria-pressed="false"><span class="kc-step__num">STEP 03</span><span class="kc-step__title">Pivot to full writeup</span></button>
+              </div>
+              <p class="killchain__detail">The JSON body overrides the backend request prefix using a trailing "#" fragment so the server fetches http://127.0.0.1:2375/info.</p>
+            </div>
+
+            <div class="trace-card__foot">
+              <p class="trace-card__caption">
+                That body is the writeup’s first request. It reaches the Docker API on 127.0.0.1:2375 and returns daemon info, including the container id used for the escape.
+              </p>
+              <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);">blog.achux.xyz</span>
+            </div>
+          </article>
+
+          <!-- Trace 2: UofTCTF 2024 -->
+          <article id="trace-uoft" class="trace-card">
+            <div class="trace-card__head">
+              <div>
+                <div class="trace-card__kicker">
+                  <span>UofTCTF 2024</span>
+                  <span>·</span>
+                  <span class="tag tag--accent">CMDi &amp; Cache</span>
+                </div>
+                <h3 class="trace-card__title">
+                  <a href="https://blog.achux.xyz/posts/uoftctf/" target="_blank" rel="noopener noreferrer">
+                    FFmpeg command injection &amp; web cache deception <span class="ext-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </h3>
+              </div>
+              <a class="btn btn--sm" href="https://blog.achux.xyz/posts/uoftctf/" target="_blank" rel="noopener noreferrer">
+                Read writeup <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="wire is-annotated" data-trace="uoftctf">
+              <div class="wire__bar">
+                <div class="wire__tabs" role="tablist" aria-label="UofTCTF payload format">
+                  <button class="wire__tab" type="button" role="tab" data-view="http" aria-selected="true">HTTP</button>
+                  <button class="wire__tab" type="button" role="tab" data-view="hex" aria-selected="false">HEX</button>
+                  <button class="wire__tab" type="button" role="tab" data-view="curl" aria-selected="false">cURL</button>
+                </div>
+                <div class="wire__tools">
+                  <button class="wire__tool-btn wire__tool-btn--replay" type="button" data-action="replay-trace">▶ Replay</button>
+                  <button class="wire__tool-btn" type="button" data-action="toggle-vector" aria-pressed="true">Highlight vector</button>
+                  <button class="wire__tool-btn" type="button" data-action="copy-trace">Copy</button>
+                </div>
+              </div>
+              <div class="wire__body" tabindex="0" aria-label="UofTCTF 2024 command injection payload">
+                <div class="wire__row"><span class="wire__off">0000</span><span class="wire__line"><mark class="wire__vector">$(sleep 10)</mark></span></div>
+              </div>
+              <div class="wire__response" aria-live="polite">
+                <div class="wire__res-head"><span class="wire__res-status"></span><span class="wire__res-lat"></span></div>
+                <pre class="wire__res-code"></pre>
+                <div class="timing-bar"><div class="timing-bar__fill"></div></div>
+              </div>
+            </div>
+
+            <div class="killchain" aria-label="UofTCTF 2024 walkthrough steps">
+              <div class="killchain__steps" role="group">
+                <button class="kc-step" type="button" aria-pressed="true"><span class="kc-step__num">STEP 01</span><span class="kc-step__title">Probe timing oracle</span></button>
+                <button class="kc-step" type="button" aria-pressed="false"><span class="kc-step__num">STEP 02</span><span class="kc-step__title">Confirm argument handling</span></button>
+                <button class="kc-step" type="button" aria-pressed="false"><span class="kc-step__num">STEP 03</span><span class="kc-step__title">Chain &amp; document</span></button>
+              </div>
+              <p class="killchain__detail">Placing $(sleep 10) inside the Voice Changer FFmpeg input introduces a deterministic 10-second response delay.</p>
+            </div>
+
+            <div class="trace-card__foot">
+              <p class="trace-card__caption">
+                The writeup places this in the FFmpeg command on Voice Changer. The response is delayed by 10 seconds.
+              </p>
+              <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);">blog.achux.xyz</span>
+            </div>
+          </article>
+
+          <!-- Trace 3: USC-CTF 2024 -->
+          <article id="trace-usc" class="trace-card">
+            <div class="trace-card__head">
+              <div>
+                <div class="trace-card__kicker">
+                  <span>USC-CTF 2024</span>
+                  <span>·</span>
+                  <span class="tag tag--accent">SQLite3 UPSERT</span>
+                </div>
+                <h3 class="trace-card__title">
+                  <a href="https://blog.achux.xyz/posts/usc-spookyql/" target="_blank" rel="noopener noreferrer">
+                    SQLite3 injection via UPSERT <span class="ext-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </h3>
+              </div>
+              <a class="btn btn--sm" href="https://blog.achux.xyz/posts/usc-spookyql/" target="_blank" rel="noopener noreferrer">
+                Read writeup <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="wire is-annotated" data-trace="uscctf">
+              <div class="wire__bar">
+                <div class="wire__tabs" role="tablist" aria-label="USC-CTF payload format">
+                  <button class="wire__tab" type="button" role="tab" data-view="http" aria-selected="true">HTTP</button>
+                  <button class="wire__tab" type="button" role="tab" data-view="hex" aria-selected="false">HEX</button>
+                  <button class="wire__tab" type="button" role="tab" data-view="curl" aria-selected="false">cURL</button>
+                </div>
+                <div class="wire__tools">
+                  <button class="wire__tool-btn wire__tool-btn--replay" type="button" data-action="replay-trace">▶ Replay</button>
+                  <button class="wire__tool-btn" type="button" data-action="toggle-vector" aria-pressed="true">Highlight vector</button>
+                  <button class="wire__tool-btn" type="button" data-action="copy-trace">Copy</button>
+                </div>
+              </div>
+              <div class="wire__body" tabindex="0" aria-label="USC-CTF 2024 raw HTTP request">
+                <div class="wire__row"><span class="wire__off">0000</span><span class="wire__line"><span class="tok-method">POST</span> /register HTTP/1.1</span></div>
+                <div class="wire__row"><span class="wire__off">0018</span><span class="wire__line"><span class="tok-hkey">Host:</span> usc-spookyql.chals.io</span></div>
+                <div class="wire__row"><span class="wire__off">0034</span><span class="wire__line"><span class="tok-hkey">Content-Type:</span> application/x-www-form-urlencoded</span></div>
+                <div class="wire__row"><span class="wire__off">0064</span><span class="wire__line"> </span></div>
+                <div class="wire__row"><span class="wire__off">0065</span><span class="wire__line">username=<mark class="wire__vector">admin', 'meow') ON CONFLICT(username) DO UPDATE SET password = 'achuxer';--</mark>&amp;password=password</span></div>
+              </div>
+              <div class="wire__response" aria-live="polite">
+                <div class="wire__res-head"><span class="wire__res-status"></span><span class="wire__res-lat"></span></div>
+                <pre class="wire__res-code"></pre>
+                <div class="timing-bar"><div class="timing-bar__fill"></div></div>
+              </div>
+            </div>
+
+            <div class="killchain" aria-label="USC-CTF 2024 walkthrough steps">
+              <div class="killchain__steps" role="group">
+                <button class="kc-step" type="button" aria-pressed="true"><span class="kc-step__num">STEP 01</span><span class="kc-step__title">Break INSERT tuple</span></button>
+                <button class="kc-step" type="button" aria-pressed="false"><span class="kc-step__num">STEP 02</span><span class="kc-step__title">Store hashed credential</span></button>
+                <button class="kc-step" type="button" aria-pressed="false"><span class="kc-step__num">STEP 03</span><span class="kc-step__title">Read /dashboard flag</span></button>
+              </div>
+              <p class="killchain__detail">The /register username field closes the SQLite INSERT values clause and appends an ON CONFLICT(username) DO UPDATE clause.</p>
+            </div>
+
+            <div class="trace-card__foot">
+              <p class="trace-card__caption">
+                The username is the payload the writeup shows for /register. The UPSERT rewrites the admin password. The posted solve hashes that password before it is stored, then logs in and reads the flag from /dashboard.
+              </p>
+              <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);">blog.achux.xyz</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="archive-banner">
+          <p class="archive-banner__text">
+            <strong>28 writeups</strong> published across HackTheBox, TryHackMe, Root-Me, 1337 Local CTF, PearlCTF, UofTCTF, and USC-CTF.
+          </p>
+          <a class="btn btn--primary" href="https://blog.achux.xyz" target="_blank" rel="noopener noreferrer">
+            Browse full archive <span class="ext-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER:06 — CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="section__inner reveal">
+        <div class="proto-bar">
+          <span class="proto-bar__req">GET /contact HTTP/1.1</span>
+          <span class="proto-bar__meta">
+            <span class="proto-bar__layer">LAYER:06</span>
+            <span class="proto-bar__ok">200 OK</span>
+            <span>· 21@achux.xyz</span>
+          </span>
+        </div>
+
+        <div class="section__head">
+          <div class="section__title-group">
+            <span class="section__index">06</span>
+            <h2 id="contact-heading" class="section__title">Contact</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact__email-row">
+              <a class="contact__email" href="mailto:21@achux.xyz">21@achux.xyz</a>
+              <button class="btn btn--sm" type="button" data-copy="21@achux.xyz" data-copy-label="Copied 21@achux.xyz">
+                Copy address
+              </button>
+            </div>
+            <p class="contact__copy">Scope, a target, or a CTF team slot — send it.</p>
+
+            <div class="topic-row" role="group" aria-label="Message topic">
+              <button class="topic-chip" type="button" data-topic="Scope / Audit" aria-pressed="true">Scope / Audit</button>
+              <button class="topic-chip" type="button" data-topic="Bug Bounty / Target" aria-pressed="false">Target</button>
+              <button class="topic-chip" type="button" data-topic="CTF Team Slot" aria-pressed="false">CTF team slot</button>
+              <button class="topic-chip" type="button" data-topic="General" aria-pressed="false">Other</button>
+            </div>
+
+            <form id="mail-form" class="mail-form" novalidate>
+              <div class="field">
+                <label class="field__label" for="contact-name">
+                  <span>Name or handle</span>
+                  <span style="color: var(--ink-muted);">required</span>
+                </label>
+                <input id="contact-name" class="field__input" name="name" type="text" autocomplete="name" placeholder="Your name or handle" required />
+                <span id="contact-name-err" class="field__error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="contact-message">
+                  <span>Message</span>
+                  <span style="color: var(--ink-muted);">required</span>
+                </label>
+                <textarea id="contact-message" class="field__textarea" name="message" rows="5" placeholder="Program scope, target details, or event dates..." required></textarea>
+                <span id="contact-message-err" class="field__error" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit">Open in mail client</button>
+                <button id="copy-message-btn" class="btn" type="button">Copy formatted message</button>
+              </div>
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div>
+            <p class="subhead" style="margin-bottom: 0.9rem;">Elsewhere</p>
+            <ul class="directory">
+              <li>
+                <a class="directory__item" href="https://github.com/ACHUX21" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">GitHub</span>
+                  <span class="directory__host">github.com <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="directory__item" href="https://bugcrowd.com/h/ACH21" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">Bugcrowd</span>
+                  <span class="directory__host">bugcrowd.com <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="directory__item" href="https://linkedin.com/in/achux21" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">LinkedIn</span>
+                  <span class="directory__host">linkedin.com <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="directory__item" href="https://blog.f1ux.team/members/" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">F1ux</span>
+                  <span class="directory__host">blog.f1ux.team <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="directory__item" href="https://ctftime.org/user/150843" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">CTFtime</span>
+                  <span class="directory__host">ctftime.org <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="directory__item" href="https://blog.achux.xyz" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">Blog</span>
+                  <span class="directory__host">blog.achux.xyz <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="directory__item" href="https://tryhackme.com/p/achux21" target="_blank" rel="noopener noreferrer">
+                  <span class="directory__name">TryHackMe</span>
+                  <span class="directory__host">tryhackme.com <span class="ext-arrow" aria-hidden="true">↗</span></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="colophon">
+      <div class="colophon__inner">
+        <span>© 2026 Achraf Ouazzani Chahidi · ACHUX21</span>
+        <div class="colophon__links">
+          <button type="button" data-open-cli>Wire CLI (/)</button>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
   </main>
-  <Command />
+
+  <!-- ======================================================================
+       EXPANDABLE WIRE CLI OVERLAY (/ or Ctrl+K)
+       ====================================================================== -->
+  <section id="cli" class="cli" role="dialog" aria-label="Wire interactive terminal" aria-hidden="true">
+    <div class="cli__head">
+      <span class="cli__title">
+        <span class="cli__dot" aria-hidden="true"></span>
+        <span>achux21@dalian — wire shell</span>
+      </span>
+      <div class="cli__head-actions">
+        <button id="cli-expand" class="cli__close" type="button" aria-pressed="false">Expand</button>
+        <button id="cli-close" class="cli__close" type="button" aria-label="Close wire shell">ESC</button>
+      </div>
+    </div>
+
+    <div class="cli__quick" aria-label="Quick commands">
+      <button class="cli__chip" type="button" data-cli-cmd="help">help</button>
+      <button class="cli__chip" type="button" data-cli-cmd="whoami">whoami</button>
+      <button class="cli__chip" type="button" data-cli-cmd="scan typosquat">scan typosquat</button>
+      <button class="cli__chip" type="button" data-cli-cmd="replay pearlctf">replay pearlctf</button>
+      <button class="cli__chip" type="button" data-cli-cmd="ping dalian">ping dalian</button>
+      <button class="cli__chip" type="button" data-cli-cmd="wired">wired</button>
+    </div>
+
+    <div id="cli-out" class="cli__out" aria-live="polite"></div>
+
+    <form id="cli-form" class="cli__form" autocomplete="off">
+      <label class="sr-only" for="cli-input">Terminal command</label>
+      <span class="cli__prompt" aria-hidden="true">&gt;</span>
+      <input id="cli-input" class="cli__input" type="text" placeholder="help, scan typosquat, replay uoftctf, crt on, theme paper..." spellcheck="false" />
+    </form>
+  </section>
+
+  <!-- Live feedback toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    import '../scripts/app.js';
+  </script>
 </Base>
-
-<script>
-  import { layers } from '../data/site';
-
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('.feature').forEach((feature) => {
-    if (reduce) return;
-    feature.classList.add('will-animate');
-    const observer = new IntersectionObserver((entries) => {
-      if (entries.some((entry) => entry.isIntersecting)) feature.classList.add('is-in');
-    }, { threshold: 0.15 });
-    observer.observe(feature);
-  });
-
-  const layerNow = document.getElementById('layer-now');
-  function markLayer() {
-    const line = window.scrollY + 110;
-    let current = layers[0];
-    for (const layer of layers) {
-      const el = document.getElementById(layer.id);
-      if (!el) continue;
-      const top = el.getBoundingClientRect().top + window.scrollY;
-      if (top <= line) current = layer;
-    }
-    document.querySelectorAll('[data-section], [data-depth]').forEach((node) => {
-      const id = node.getAttribute('data-section') || node.getAttribute('data-depth');
-      if (id === current.id) node.setAttribute('aria-current', 'true');
-      else node.removeAttribute('aria-current');
-    });
-    if (layerNow) layerNow.textContent = `LAYER:${current.n} ${current.name}`;
-  }
-  markLayer();
-  document.addEventListener('scroll', markLayer, { passive: true });
-  window.addEventListener('resize', markLayer);
-</script>
