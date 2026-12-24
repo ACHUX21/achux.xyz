@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Design Tokens — achux.xyz (Wired Twilight Violet Edition)
+   Palette anchored in obsidian-plum shadows, luminous wisteria-lavender,
+   cool porcelain ink, and phosphor-mint HTTP 200 signals.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Core surfaces — Dusk Violet (default) */
+  --bg: #0c0a12;
+  --bg-elevated: #14111d;
+  --bg-hover: #1c1729;
+  --bg-topbar: rgba(12, 10, 18, 0.84);
+  --bg-rail: #09070e;
+
+  /* Typography inks (WCAG AA/AAA verified on --bg) */
+  --ink: #f4f0f9;
+  --ink-secondary: #c5bcd6;
+  --ink-muted: #8f84a6;
+
+  /* Primary Twilight Lavender & Electric Iris Accent */
+  --accent: #c8a2ff;
+  --accent-strong: #a774ff;
+  --accent-hover: #e1ccff;
+  --accent-soft: rgba(167, 116, 255, 0.14);
+  --accent-line: rgba(200, 162, 255, 0.36);
+  --accent-glow: rgba(167, 116, 255, 0.16);
+
+  /* Protocol & Severity Signal Tones */
+  --signal: #6ee7b7;
+  --signal-soft: rgba(110, 231, 183, 0.12);
+
+  --danger: #f47292;
+  --danger-soft: rgba(244, 114, 146, 0.14);
+
+  --orchid: #e5a3ff;
+  --orchid-soft: rgba(229, 163, 255, 0.13);
+
+  /* Structural hairlines */
+  --line: rgba(224, 210, 248, 0.10);
+  --line-strong: rgba(224, 210, 248, 0.22);
+
+  /* Dedicated dark wire-capture console surfaces */
+  --console-bg: #07050b;
+  --console-bar: #100c18;
+  --console-ink: #f4f0f9;
+  --console-secondary: #c5bcd6;
+  --console-muted: #7f7496;
+  --console-line: rgba(224, 210, 248, 0.11);
+  --console-accent: #c8a2ff;
+  --console-signal: #6ee7b7;
+  --console-danger: #f47292;
+  --console-vector-bg: rgba(167, 116, 255, 0.24);
+  --console-vector-line: rgba(200, 162, 255, 0.82);
+
+  /* Hero ink tokens (always over dark dusk photography) */
+  --hero-ink: #f4f0f9;
+  --hero-secondary: #d4cce2;
+  --hero-muted: #a397ba;
+  --hero-accent: #d2b3ff;
+  --hero-line: rgba(224, 210, 248, 0.18);
+
+  /* Selection */
+  --selection-bg: rgba(167, 116, 255, 0.34);
+  --selection-ink: #f4f0f9;
+
+  /* Typography stacks */
+  --font-display: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout metrics */
+  --rail-w: 222px;
+  --topbar-h: 52px;
+  --content-max: 1140px;
+  --gutter: clamp(1.25rem, 4vw, 3.25rem);
+  --section-py: clamp(3.5rem, 6.2vw, 5.5rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 260ms;
+  --dur-slow: 540ms;
+
+  /* Explicit z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-rail: 40;
+  --z-topbar: 50;
+  --z-backdrop: 60;
+  --z-drawer: 65;
+  --z-cli: 75;
+  --z-toast: 90;
+}
+
+/* Archival Lilac Paper (Light Theme) */
+[data-theme="paper"] {
+  color-scheme: light;
+
+  --bg: #f6f3fb;
+  --bg-elevated: #ede7f6;
+  --bg-hover: #e3daef;
+  --bg-topbar: rgba(246, 243, 251, 0.90);
+  --bg-rail: #efeaf7;
+
+  --ink: #161122;
+  --ink-secondary: #4a415d;
+  --ink-muted: #6c6184;
+
+  --accent: #6936c7;
+  --accent-strong: #5828b3;
+  --accent-hover: #491e9c;
+  --accent-soft: rgba(105, 54, 199, 0.10);
+  --accent-line: rgba(105, 54, 199, 0.36);
+  --accent-glow: rgba(105, 54, 199, 0.08);
+
+  --signal: #0f7655;
+  --signal-soft: rgba(15, 118, 85, 0.10);
+
+  --danger: #be185d;
+  --danger-soft: rgba(190, 24, 93, 0.10);
+
+  --orchid: #7e22ce;
+  --orchid-soft: rgba(126, 34, 206, 0.10);
+
+  --line: rgba(22, 17, 34, 0.10);
+  --line-strong: rgba(22, 17, 34, 0.24);
+
+  --selection-bg: rgba(105, 54, 199, 0.20);
+  --selection-ink: #161122;
+}

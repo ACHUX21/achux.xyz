@@ -1,11 +1,36 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Not found — Achraf Ouazzani Chahidi">
-  <main class="missing" id="main">
-    <p class="missing__code">404</p>
-    <h1>This page is not here.</h1>
-    <p><a href="/">achux.xyz</a></p>
-    <p><a href="mailto:21@achux.xyz">21@achux.xyz</a></p>
+<Base title="404 Not Found — Achraf Ouazzani Chahidi">
+  <main id="main-content" class="not-found">
+    <div class="proto-bar">
+      <span id="nf-req" class="proto-bar__req">GET /404 HTTP/1.1</span>
+      <span class="proto-bar__meta">
+        <span style="color: var(--danger);">404 Not Found</span>
+      </span>
+    </div>
+
+    <div>
+      <h1 class="not-found__code">404</h1>
+      <p style="margin-top: 1rem; font-size: 1.125rem; color: var(--ink-secondary); max-width: 44ch;">
+        This page is not here. The requested route does not map to any layer on achux.xyz.
+      </p>
+      <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn btn--primary" href="/">Return to achux.xyz</a>
+        <a class="btn" href="mailto:21@achux.xyz">21@achux.xyz</a>
+      </div>
+    </div>
+
+    <footer class="mono" style="font-size: 0.78125rem; color: var(--ink-muted);">
+      © 2026 Achraf Ouazzani Chahidi · ACHUX21
+    </footer>
   </main>
+  <script is:inline>
+    (function () {
+      var el = document.getElementById('nf-req');
+      if (el && location.pathname) {
+        el.textContent = 'GET ' + location.pathname + ' HTTP/1.1';
+      }
+    })();
+  </script>
 </Base>

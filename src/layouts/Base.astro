@@ -6,10 +6,12 @@ interface Props {
   title?: string;
   description?: string;
 }
+
 const {
   title = `${site.name} — ACHUX21`,
   description = site.description,
 } = Astro.props;
+
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const image = new URL('/og.png', site.url).href;
 ---
@@ -24,7 +26,8 @@ const image = new URL('/og.png', site.url).href;
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="author" content={site.name} />
-    <meta name="theme-color" content="#141218" />
+    <meta name="theme-color" content="#0c0a12" />
+
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -33,10 +36,32 @@ const image = new URL('/og.png', site.url).href;
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={image} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+
+    <script is:inline>
+      (function () {
+        try {
+          if (localStorage.getItem('achux-theme') === 'paper') {
+            document.documentElement.setAttribute('data-theme', 'paper');
+          }
+          if (localStorage.getItem('achux-crt') === 'on') {
+            document.documentElement.setAttribute('data-crt', 'on');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <slot />
   </body>
 </html>
