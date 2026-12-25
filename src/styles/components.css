@@ -982,12 +982,123 @@ a:hover .ext-arrow {
   color: var(--ink);
 }
 
+.featured-project__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.65rem 1rem;
+}
+
+.featured-project__motto {
+  font-family: var(--font-mono);
+  font-style: italic;
+  font-size: 0.875rem;
+  color: var(--accent);
+}
+
 .featured-project__desc {
   margin-top: 0.75rem;
-  max-width: 58ch;
+  max-width: 62ch;
   font-size: 1rem;
   color: var(--ink-secondary);
   line-height: 1.65;
+}
+
+/* Interactive NoeSIS 4-agent architecture explorer */
+.noesis-agents {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.noesis-agent {
+  text-align: left;
+  background: var(--bg);
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  transition: background-color var(--dur-fast), box-shadow var(--dur-fast);
+}
+
+.noesis-agent:hover {
+  background: var(--bg-hover);
+}
+
+.noesis-agent[aria-pressed="true"] {
+  background: var(--accent-soft);
+  box-shadow: inset 0 2px 0 var(--accent);
+}
+
+.noesis-agent__num {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--accent);
+}
+
+.noesis-agent__name {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.noesis-agent__tag {
+  font-family: var(--font-mono);
+  font-size: 0.71875rem;
+  color: var(--ink-muted);
+}
+
+.noesis-panel {
+  margin-top: 1rem;
+  border: 1px solid var(--console-line);
+  background: var(--console-bg);
+  color: var(--console-ink);
+}
+
+.noesis-panel__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.55rem 0.95rem;
+  background: var(--console-bar);
+  border-bottom: 1px solid var(--console-line);
+  font-family: var(--font-mono);
+  font-size: 0.71875rem;
+}
+
+.noesis-panel__role {
+  color: var(--console-accent);
+  font-weight: 500;
+}
+
+.noesis-panel__cmd {
+  color: var(--console-signal);
+}
+
+.noesis-panel__body {
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.noesis-panel__summary {
+  font-size: 0.90625rem;
+  line-height: 1.6;
+  color: var(--console-ink);
+}
+
+.noesis-panel__highlights {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--console-secondary);
 }
 
 /* 3-stage interactive packguard pipeline */
@@ -1958,11 +2069,16 @@ a:hover .ext-arrow {
   .killchain__steps {
     grid-template-columns: 1fr;
   }
+
+  .noesis-agents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
   .placements-grid,
-  .authored-grid {
+  .authored-grid,
+  .noesis-agents {
     grid-template-columns: 1fr;
   }
 

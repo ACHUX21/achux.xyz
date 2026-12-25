@@ -9,9 +9,9 @@ Personal portfolio of **Achraf Ouazzani Chahidi (`ACHUX21` / Bugcrowd `ACH21`)**
 - **Dual-Timezone Dossier (`01 / whoami`)**: Synchronized Dalian (`UTC+8`) and Casablanca (`UTC+1`) clocks, copyable INE `eJPTv2` ID (`89951440`), and attack-surface trace links.
 - **Interactive Prize Meter & Record (`02 / record`)**: Proportional `80,000 DH` podium prize bar synced with filterable placements (`All`, `1st Place`, `2025`, `2024`).
 - **Coordinated Disclosures (`03 / bugs`)**: Consolidated disclosure cards (`Viator` High `$2,150 USD`, undisclosed Moroccan P4 `$150 USD`) with proportional bounty bar.
-- **Interactive `packguard` Local Pipeline Lab (`04 / work`)**: 3-stage offline scan simulator (`Static Analysis → Typosquat Checks → Local Ollama`) right inside the spotlight card, plus project filters.
+- **NoeSIS Flagship & Interactive `packguard` Lab (`04 / work`)**: Highlights **NoeSIS** (*"Guide, not solve."*) with an interactive 4-agent architecture explorer (`Main`, `Mentor`, `Examiner`, `Archivist`) alongside the `packguard` 3-stage offline pipeline simulator and project filters (`All`, `Security Tools`, `Platforms`).
 - **Writeups Request / Response Replay & Kill-Chain (`05 / writeups`)**: Switch between **HTTP**, canonical **HEX + ASCII**, and **cURL**; toggle vector highlighting; copy tab-accurate payloads; click **`▶ Replay`** for simulated responses; and step through each 3-stage walkthrough.
-- **Validated Contact Composer & Expandable Wire CLI (`06 / contact`, `/`, `Ctrl/Cmd+K`)**: Topic chips, inline validation, formatted clipboard copy + `mailto:`, and expandable terminal (`scan`, `replay`, `ping dalian`, `cert`, `crt on|off`, `glitch`, `theme dusk|paper`, history, and `Tab` completion).
+- **Validated Contact Composer & Expandable Wire CLI (`06 / contact`, `/`, `Ctrl/Cmd+K`)**: Topic chips, inline validation, formatted clipboard copy + `mailto:`, and expandable terminal (`noesis`, `scan`, `replay`, `ping dalian`, `cert`, `crt on|off`, `glitch`, `theme dusk|paper`, history, and `Tab` completion).
 
 ## Develop
 

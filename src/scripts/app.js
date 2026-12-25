@@ -6,7 +6,7 @@
  * + kill-chain stepper, validated contact composer, drawer, and Wire CLI.
  */
 
-import { LAYERS, ROLES, PACKGUARD_SAMPLES, WRITEUP_TRACES, toHexDump } from './data.js';
+import { LAYERS, ROLES, NOESIS_AGENTS, PACKGUARD_SAMPLES, WRITEUP_TRACES, toHexDump } from './data.js';
 import { initWiredCanvas } from './canvas.js';
 import { initCli } from './cli.js';
 
@@ -516,6 +516,30 @@ function initPackguardLab() {
 }
 
 /* --------------------------------------------------------------------------
+   Interactive NoeSIS 4-Agent Architecture Explorer
+   -------------------------------------------------------------------------- */
+function initNoesisExplorer() {
+  const btns = $$('[data-noesis-agent]');
+  const roleEl = $('#noesis-agent-role');
+  const summaryEl = $('#noesis-agent-summary');
+  const highlightsEl = $('#noesis-agent-highlights');
+  if (!btns.length || !summaryEl) return;
+
+  const selectAgent = (key) => {
+    const info = NOESIS_AGENTS[key];
+    if (!info) return;
+    btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.noesisAgent === key)));
+    if (roleEl) roleEl.textContent = `${info.title.toUpperCase()} · ${info.role}`;
+    summaryEl.textContent = info.summary;
+    if (highlightsEl) highlightsEl.textContent = info.highlights;
+  };
+
+  btns.forEach((btn) => {
+    btn.addEventListener('click', () => selectAgent(btn.dataset.noesisAgent));
+  });
+}
+
+/* --------------------------------------------------------------------------
    Interactive HTTP / HEX / cURL + Replay Response + Kill-Chain Stepper
    -------------------------------------------------------------------------- */
 function escapeHtml(str) {
@@ -838,6 +862,7 @@ function boot() {
   initSpecularSurfaces();
   initScrollspyAndHeaders();
   initRecordAndWorkFilters();
+  initNoesisExplorer();
   initPackguardLab();
   initWriteupInspectors();
   initCopyButtons();

@@ -50,7 +50,7 @@ import Base from '../layouts/Base.astro';
             <a class="rail__link" href="#work">
               <span class="rail__link-num">04</span>
               <span class="rail__link-slug">work</span>
-              <span class="rail__link-key">4</span>
+              <span class="rail__link-key">5</span>
             </a>
           </li>
           <li>
@@ -661,7 +661,7 @@ import Base from '../layouts/Base.astro';
       </div>
     </section>
 
-    <!-- LAYER:04 — WORK (Interactive packguard Pipeline Lab + Project Index) -->
+    <!-- LAYER:04 — WORK (NoeSIS Flagship + Interactive packguard Lab + Project Index) -->
     <section id="work" class="section" aria-labelledby="work-heading">
       <div class="section__inner reveal">
         <div class="proto-bar">
@@ -669,7 +669,7 @@ import Base from '../layouts/Base.astro';
           <span class="proto-bar__meta">
             <span class="proto-bar__layer">LAYER:04</span>
             <span class="proto-bar__ok">200 OK</span>
-            <span>· 4 projects</span>
+            <span>· 5 projects</span>
           </span>
         </div>
 
@@ -680,11 +680,81 @@ import Base from '../layouts/Base.astro';
           </div>
 
           <div class="filter-tabs" role="group" aria-label="Filter projects">
-            <button class="filter-tab" type="button" data-work-filter="all" aria-pressed="true">All (4)</button>
+            <button class="filter-tab" type="button" data-work-filter="all" aria-pressed="true">All (5)</button>
             <button class="filter-tab" type="button" data-work-filter="security" aria-pressed="false">Security Tools (2)</button>
-            <button class="filter-tab" type="button" data-work-filter="platform" aria-pressed="false">Platforms (2)</button>
+            <button class="filter-tab" type="button" data-work-filter="platform" aria-pressed="false">Platforms (3)</button>
           </div>
         </div>
+
+        <!-- Flagship Project: NoeSIS + Interactive 4-Agent Architecture Explorer -->
+        <article id="work-noesis" class="featured-project surface-track" data-work-cat="platform">
+          <div class="featured-project__top">
+            <div>
+              <p class="featured-project__kicker">Flagship Learning Workspace · MIT</p>
+              <div class="featured-project__title-row">
+                <h3 class="featured-project__name">NoeSIS</h3>
+                <span class="featured-project__motto">Guide, not solve.</span>
+              </div>
+              <p class="featured-project__desc">
+                Local-first cybersecurity and CTF learning companion that coaches, evaluates evidence, and sharpens human skill rather than solving challenges on your behalf. Combines a 4-agent PydanticAI team, 6 instant loopback web drills, isolated Docker CTF labs with verified teardown, an HTTP Repeater, and a private SQLite skill graph.
+              </p>
+            </div>
+            <a class="btn btn--primary" href="https://github.com/ACHUX21/NoeSIS" target="_blank" rel="noopener noreferrer">
+              View code on GitHub <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="noesis-agents" role="group" aria-label="NoeSIS 4-agent architecture">
+            <button class="noesis-agent" type="button" data-noesis-agent="main" aria-pressed="true">
+              <span class="noesis-agent__num">AGENT 01</span>
+              <span class="noesis-agent__name">Main</span>
+              <span class="noesis-agent__tag">routes &amp; policy</span>
+            </button>
+            <button class="noesis-agent" type="button" data-noesis-agent="mentor" aria-pressed="false">
+              <span class="noesis-agent__num">AGENT 02</span>
+              <span class="noesis-agent__name">Mentor</span>
+              <span class="noesis-agent__tag">teaches · Socratic</span>
+            </button>
+            <button class="noesis-agent" type="button" data-noesis-agent="examiner" aria-pressed="false">
+              <span class="noesis-agent__num">AGENT 03</span>
+              <span class="noesis-agent__name">Examiner</span>
+              <span class="noesis-agent__tag">evaluates evidence</span>
+            </button>
+            <button class="noesis-agent" type="button" data-noesis-agent="archivist" aria-pressed="false">
+              <span class="noesis-agent__num">AGENT 04</span>
+              <span class="noesis-agent__name">Archivist</span>
+              <span class="noesis-agent__tag">discovery &amp; labs</span>
+            </button>
+          </div>
+
+          <div class="noesis-panel" aria-live="polite">
+            <div class="noesis-panel__bar">
+              <span id="noesis-agent-role" class="noesis-panel__role">MAIN AGENT · ROUTER · ORCHESTRATOR</span>
+              <span class="noesis-panel__cmd">$ uv sync &amp;&amp; uv run noesis</span>
+            </div>
+            <div class="noesis-panel__body">
+              <p id="noesis-agent-summary" class="noesis-panel__summary">
+                Routes every learner turn across Mentor, Examiner, and Archivist while enforcing the "guide, not solve" boundary and keeping flags strictly local.
+              </p>
+              <p id="noesis-agent-highlights" class="noesis-panel__highlights">
+                Pluggable LLM routing (Ollama, OpenAI, OpenRouter, OpenAI-Compatible) · per-agent model overrides · session-scoped tool policy.
+              </p>
+            </div>
+          </div>
+
+          <div class="featured-project__foot">
+            <div class="stack-list">
+              <span class="tag tag--accent">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">PydanticAI</span>
+              <span class="tag">React 19</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">SQLite (0600)</span>
+              <span class="tag">Docker</span>
+            </div>
+            <span class="mono" style="font-size: 0.78125rem; color: var(--ink-muted);">github.com/ACHUX21/NoeSIS</span>
+          </div>
+        </article>
 
         <!-- Featured Project: packguard + Interactive Pipeline Simulator -->
         <article class="featured-project surface-track" data-work-cat="security">
@@ -1192,9 +1262,9 @@ import Base from '../layouts/Base.astro';
     <div class="cli__quick" aria-label="Quick commands">
       <button class="cli__chip" type="button" data-cli-cmd="help">help</button>
       <button class="cli__chip" type="button" data-cli-cmd="whoami">whoami</button>
+      <button class="cli__chip" type="button" data-cli-cmd="noesis">noesis</button>
       <button class="cli__chip" type="button" data-cli-cmd="scan typosquat">scan typosquat</button>
       <button class="cli__chip" type="button" data-cli-cmd="replay pearlctf">replay pearlctf</button>
-      <button class="cli__chip" type="button" data-cli-cmd="ping dalian">ping dalian</button>
       <button class="cli__chip" type="button" data-cli-cmd="wired">wired</button>
     </div>
 
