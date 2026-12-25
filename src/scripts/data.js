@@ -9,12 +9,50 @@ export const LAYERS = [
   { id: 'whoami', layer: 'LAYER:01', slug: 'whoami', req: 'GET /whoami HTTP/1.1', status: '200 OK · F1ux' },
   { id: 'record', layer: 'LAYER:02', slug: 'record', req: 'GET /record HTTP/1.1', status: '200 OK' },
   { id: 'bugs', layer: 'LAYER:03', slug: 'bugs', req: 'GET /bugs HTTP/1.1', status: '200 OK · ACH21' },
-  { id: 'work', layer: 'LAYER:04', slug: 'work', req: 'GET /work HTTP/1.1', status: '200 OK · 4 projects' },
+  { id: 'work', layer: 'LAYER:04', slug: 'work', req: 'GET /work HTTP/1.1', status: '200 OK · 5 projects' },
   { id: 'writeups', layer: 'LAYER:05', slug: 'writeups', req: 'GET /writeups HTTP/1.1', status: '200 OK · 3 requests' },
   { id: 'contact', layer: 'LAYER:06', slug: 'contact', req: 'GET /contact HTTP/1.1', status: '200 OK · 21@achux.xyz' },
 ];
 
 export const ROLES = ['Web security', 'CTF player', 'Bug hunter', 'Writeups'];
+
+/**
+ * Interactive 4-agent coaching team overview for NoeSIS (ACHUX21/NoeSIS).
+ */
+export const NOESIS_AGENTS = {
+  main: {
+    id: 'main',
+    role: 'ROUTER · ORCHESTRATOR',
+    title: 'Main Agent',
+    summary:
+      'Routes every learner turn across Mentor, Examiner, and Archivist while enforcing the "guide, not solve" boundary and keeping flags strictly local.',
+    highlights: 'Pluggable LLM routing (Ollama, OpenAI, OpenRouter, OpenAI-Compatible) · per-agent model overrides · session-scoped tool policy.',
+  },
+  mentor: {
+    id: 'mentor',
+    role: 'TEACHES · SOCRATIC',
+    title: 'Mentor Agent',
+    summary:
+      'Coaches web security methodology without handing out exploits or flags. Guides learners through 6 instant loopback drills and bounded /hint nudges.',
+    highlights: '6 zero-Docker loopback labs (methods, cookies, access control, SQLi, XSS, SSRF) · built-in HTTP Repeater & spoiler-gated Source Explorer.',
+  },
+  examiner: {
+    id: 'examiner',
+    role: 'EVALUATES · HONEST EVIDENCE',
+    title: 'Examiner Agent',
+    summary:
+      'Produces evidence-linked formative rubric proposals tied to real attempts and notebook exchanges—never treating unknown skills as zero.',
+    highlights: 'Zoomable 4-tier Skill Graph (DAG) & Scaled Radar (0–3) · private 0600 SQLite evidence ledger with SHA-256 artifacts.',
+  },
+  archivist: {
+    id: 'archivist',
+    role: 'DISCOVERY · LAB OPS',
+    title: 'Archivist Agent',
+    summary:
+      'Discovers spoiler-free web challenges from sajjadium/ctf-archives, indexes white-box vs. black-box signals, and surfaces papers via OpenAlex & local Firecrawl.',
+    highlights: 'Explicit consent before local Docker builds · verified post-challenge teardown (Docker + TCP probes confirm ports are down).',
+  },
+};
 
 /**
  * Defensive pre-install inspection samples illustrating packguard's
@@ -238,7 +276,9 @@ export const CLI_DATA = {
     '  Total disclosed bounties: $2,300 USD',
   ],
   work: [
-    'PROJECTS (4)',
+    'PROJECTS (5)',
+    '  * NoeSIS                 Local-first CTF & security coaching companion (PydanticAI, FastAPI, React 19)',
+    '                           https://github.com/ACHUX21/NoeSIS',
     '  * packguard              npm/PyPI pre-install scanner (static, typosquat, local Ollama)',
     '                           https://github.com/ACHUX21/packguard',
     '  * checker-CVE-2024-6387  Threaded OpenSSH regreSSHion scanner (Python)',
@@ -246,6 +286,15 @@ export const CLI_DATA = {
     '  * CTF-Archive [PRIVATE]  Flask/SQLAlchemy/JWT/Socket.IO/Redis archive app',
     '  * blog.achux.xyz         28 writeups (Astro, Svelte, Tailwind)',
     '                           https://blog.achux.xyz',
+  ],
+  noesis: [
+    'NoeSIS — "Guide, not solve." (MIT · Local-first)',
+    '  Repo       https://github.com/ACHUX21/NoeSIS',
+    '  Agents     Main -> Mentor (teaches) | Examiner (evaluates) | Archivist (discovery)',
+    '  Labs       6 instant loopback drills + local Docker CTF harness w/ verified teardown',
+    '  Workbench  HTTP Repeater, spoiler-gated Source Explorer, Skill Graph (DAG) & Radar',
+    '  Stack      Python 3.11+, FastAPI, PydanticAI, React 19, TypeScript, SQLite (0600), Docker',
+    '  Run        uv sync && uv run noesis',
   ],
   writeups: [
     'FEATURED REQUEST TRACES (3 of 28 on blog.achux.xyz)',

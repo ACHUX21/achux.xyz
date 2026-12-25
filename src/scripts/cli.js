@@ -16,6 +16,7 @@ const COMMAND_LIST = [
   'cat bugs',
   'cat work',
   'cat writeups',
+  'noesis',
   'cert',
   'contact',
   'wired',
@@ -115,6 +116,7 @@ export function initCli({
         '  whoami                  bio, education, eJPTv2, F1ux',
         '  ls                      list site routes',
         '  cat record|bugs|work|writeups',
+        '  noesis                  NoeSIS 4-agent CTF coaching companion',
         '  cert                    eJPTv2 credential details',
         '  contact                 email & external links',
         '  scan express|typosquat|hook   run packguard local lab',
@@ -147,6 +149,7 @@ export function initCli({
     if (lower === 'cat bugs' || lower === 'bugs') return appendBlock(CLI_DATA.bugs);
     if (lower === 'cat work' || lower === 'work') return appendBlock(CLI_DATA.work);
     if (lower === 'cat writeups' || lower === 'writeups') return appendBlock(CLI_DATA.writeups);
+    if (lower === 'noesis' || lower === 'cat noesis') return appendBlock(CLI_DATA.noesis);
     if (lower === 'cert' || lower === 'ejpt' || lower === 'ejptv2') return appendBlock(CLI_DATA.cert);
     if (lower === 'contact') return appendBlock(CLI_DATA.contact);
 

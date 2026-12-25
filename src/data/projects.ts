@@ -10,6 +10,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: 'NoeSIS',
+    blurb:
+      'Guide, not solve. Local-first cybersecurity and CTF learning companion with 4 PydanticAI coaching agents, 6 instant loopback web drills, local Docker CTF labs with verified teardown, HTTP Repeater, and private SQLite skill graph.',
+    stack: 'Python, FastAPI, PydanticAI, React 19, TypeScript, SQLite, Docker',
+    repo: 'https://github.com/ACHUX21/NoeSIS',
+    featured: true,
+  },
+  {
     name: 'packguard',
     blurb:
       'Scans npm and PyPI packages before install. Static analysis, typosquat checks, and a local Ollama model. Nothing leaves the machine.',
